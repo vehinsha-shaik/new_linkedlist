@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #e8f5e9;
+    text-align: center;
+    padding: 40px;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 40px;
+    box-shadow: 0 15px 0 #a5d6a7;
+    border: 6px solid #81c784;
+    display: inline-block;
+}
+
+input {
+    padding: 15px;
+    border: 3px solid #81c784;
+    border-radius: 20px;
+    font-family: 'Fredoka', sans-serif;
+    margin: 10px;
+    width: 200px;
+    outline: none;
+}
+
+.list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+    background: #f1f8e9;
+    border-radius: 30px;
+    min-height: 100px;
+    margin-bottom: 30px;
+    border: 4px dashed #a5d6a7;
+}
+
+.node {
+    width: 70px;
+    height: 70px;
+    background: white;
+    border: 5px solid #4caf50;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.6rem;
+    color: #2e7d32;
+    box-shadow: 0 8px 0 #388e3c;
+    animation: bounceIn 0.5s ease;
+}
+
+@keyframes bounceIn {
+    0% { transform: scale(0); }
+    70% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+button {
+    font-family: 'Fredoka', sans-serif;
+    background: #ff7043;
+    color: white;
+    border: none;
+    padding: 18px 45px;
+    font-size: 1.3rem;
+    border-radius: 100px;
+    cursor: pointer;
+    box-shadow: 0 10px 0 #e64a19;
+}
+
+button:active { transform: translateY(6px); box-shadow: 0 4px 0 #e64a19; }
+
+#status { font-weight: 600; color: #1b5e20; margin-top: 20px; }
